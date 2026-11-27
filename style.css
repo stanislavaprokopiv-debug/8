@@ -1,0 +1,972 @@
+/* ================================
+   ГЛОБАЛЬНІ НАЛАШТУВАННЯ
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background-color: #eef5e9;
+    font-family: Arial, sans-serif;
+    color: #263326;
+    line-height: 1.6;
+
+    /* Забороняємо горизонтальну прокрутку */
+    overflow-x: hidden;
+
+    /* Відступ через фіксовану шапку */
+    padding-top: 80px;
+}
+
+
+/* Усі зображення адаптивні */
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+/* ================================
+   КОНТЕЙНЕР
+================================ */
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+/* ================================
+   ШАПКА
+================================ */
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    background: linear-gradient(
+        135deg,
+        #304d30,
+        #426b42
+    );
+
+    color: white;
+
+    z-index: 1000;
+
+    box-shadow:
+        0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+
+.header-container {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 15px 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+/* Логотип */
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+
+/* ================================
+   НАВІГАЦІЯ
+================================ */
+
+.nav-menu {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 10px;
+}
+
+
+.nav-menu a {
+    color: white;
+
+    text-decoration: none;
+
+    padding: 10px 14px;
+
+    min-height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 6px;
+
+    transition:
+        color 0.3s ease,
+        background-color 0.3s ease,
+        text-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+.nav-menu a:hover {
+    color: #d8ffd8;
+
+    background-color: rgba(255, 255, 255, 0.12);
+
+    text-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.4);
+
+    transform: translateY(-2px);
+}
+
+
+/* ================================
+   HERO
+================================ */
+
+.hero-section {
+    padding: 60px 0;
+
+    background:
+        linear-gradient(
+            135deg,
+            #4d784d,
+            #263f26
+        );
+
+    color: white;
+
+    text-align: center;
+}
+
+
+.hero-section h1 {
+    font-size: 38px;
+
+    margin-bottom: 25px;
+
+    text-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+
+.main-image {
+    width: 100%;
+    max-width: 500px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 10px;
+
+    border: 3px solid white;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.3);
+
+    transition:
+        transform 0.4s ease;
+}
+
+
+.main-image:hover {
+    transform: scale(1.03);
+}
+
+
+.intro {
+    font-size: 20px;
+
+    margin-bottom: 25px;
+}
+
+
+/* Кнопка героя */
+
+.hero-button {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 44px;
+
+    padding: 12px 24px;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #68a868,
+            #3f713f
+        );
+
+    box-shadow:
+        0 4px 8px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.hero-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 7px 14px rgba(0, 0, 0, 0.35);
+}
+
+
+.hero-button:active {
+    transform: translateY(1px);
+}
+
+
+/* ================================
+   СЕКЦІЇ
+================================ */
+
+.section {
+    padding: 60px 0;
+}
+
+
+.section-alt {
+    background-color: #dfeadb;
+}
+
+
+.section h2 {
+    text-align: center;
+
+    font-size: 30px;
+
+    margin-bottom: 30px;
+
+    color: #304d30;
+}
+
+
+.section h3 {
+    margin-bottom: 12px;
+
+    color: #304d30;
+}
+
+
+/* ================================
+   КАРТКИ
+================================ */
+
+.cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+
+.card {
+    width: 100%;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #ffffff,
+            #dcebd8
+        );
+
+    box-shadow:
+        0 5px 10px rgba(0, 0, 0, 0.15),
+        0 12px 25px rgba(0, 0, 0, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.card:hover {
+    transform:
+        translateY(-6px)
+        scale(1.015);
+
+    box-shadow:
+        0 10px 18px rgba(0, 0, 0, 0.2),
+        0 18px 35px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ================================
+   BADGE
+================================ */
+
+.badge {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    margin-bottom: 12px;
+
+    border-radius: 20px;
+
+    background-color: #426b42;
+
+    color: white;
+
+    font-size: 13px;
+}
+
+
+/* ================================
+   ІНФОРМАЦІЙНА КАРТКА
+================================ */
+
+.info-card {
+    padding: 30px;
+
+    border-radius: 12px;
+
+    background:
+        radial-gradient(
+            circle,
+            #ffffff,
+            #cfe3ca
+        );
+
+    box-shadow:
+        0 5px 12px rgba(0, 0, 0, 0.15),
+        0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+.info-card h2 {
+    text-align: left;
+}
+
+
+/* ================================
+   ГАЛЕРЕЯ
+================================ */
+
+.grid-gallery {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+
+.gallery-item {
+    width: 100%;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+
+.gallery-item img {
+    width: 100%;
+
+    transition:
+        transform 0.4s ease;
+}
+
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+
+/* ================================
+   ТАБЛИЦЯ
+================================ */
+
+.table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: white;
+}
+
+
+th,
+td {
+    padding: 12px;
+
+    border: 1px solid #b8c9b4;
+
+    text-align: left;
+}
+
+
+th {
+    background-color: #304d30;
+
+    color: white;
+}
+
+
+tr:nth-child(even) {
+    background-color: #f1f6ef;
+}
+
+
+/* ================================
+   ФОРМА
+================================ */
+
+.feedback-form {
+    width: 100%;
+
+    max-width: 700px;
+
+    margin: 0 auto;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+.form-group > label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+}
+
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #aebdaa;
+
+    border-radius: 6px;
+
+    font-size: 16px;
+
+    font-family: Arial, sans-serif;
+
+    box-shadow:
+        inset 0 2px 5px rgba(0, 0, 0, 0.08);
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    outline: none;
+
+    border-color: #426b42;
+
+    box-shadow:
+        inset 0 2px 5px rgba(0, 0, 0, 0.08),
+        0 0 0 3px rgba(66, 107, 66, 0.15);
+}
+
+
+textarea {
+    resize: vertical;
+}
+
+
+/* Радіо та checkbox */
+
+.radio-group,
+.checkbox-group {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+}
+
+
+.radio-group label,
+.checkbox-group label {
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    min-height: 44px;
+
+    cursor: pointer;
+}
+
+
+/* ================================
+   КНОПКА ФОРМИ
+================================ */
+
+.submit-button {
+    width: 100%;
+
+    min-height: 44px;
+
+    padding: 12px 20px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #5c945c,
+            #304d30
+        );
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 4px 8px rgba(0, 0, 0, 0.2);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.submit-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+.submit-button:active {
+    transform: translateY(1px);
+}
+
+
+/* ================================
+   КНОПКА ВГОРУ
+================================ */
+
+.back-to-top {
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background-color: #304d30;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 50%;
+
+    font-size: 22px;
+
+    z-index: 900;
+
+    box-shadow:
+        0 4px 10px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease;
+}
+
+
+.back-to-top:hover {
+    transform: translateY(-4px);
+
+    background-color: #426b42;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+.site-footer {
+    padding: 30px 0;
+
+    background-color: #263f26;
+
+    color: white;
+
+    text-align: center;
+}
+
+
+.site-footer p {
+    margin: 5px 0;
+}
+
+
+/* ==================================================
+   АДАПТИВНІСТЬ — ПЛАНШЕТ
+   до 1024px
+================================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .cards {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .grid-gallery {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .section {
+        padding: 45px 0;
+    }
+
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+}
+
+
+/* ==================================================
+   АДАПТИВНІСТЬ — СМАРТФОН
+   до 768px
+================================================== */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding-top: 145px;
+    }
+
+
+    html {
+        scroll-padding-top: 155px;
+    }
+
+
+    /* Шапка стає вертикальною */
+
+    .header-container {
+        flex-direction: column;
+
+        gap: 12px;
+
+        padding: 12px 15px;
+    }
+
+
+    .logo {
+        font-size: 22px;
+    }
+
+
+    /* Навігація переноситься */
+
+    .nav-menu {
+        width: 100%;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 8px;
+    }
+
+
+    .nav-menu a {
+        min-height: 44px;
+
+        padding: 8px 10px;
+    }
+
+
+    /* Картки */
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+
+    .card {
+        width: 100%;
+    }
+
+
+    /* Галерея */
+
+    .grid-gallery {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Форма */
+
+    .feedback-form {
+        width: 100%;
+
+        margin: 0;
+
+        padding: 20px;
+    }
+
+
+    /* Радіо та checkbox вертикально */
+
+    .radio-group,
+    .checkbox-group {
+        flex-direction: column;
+
+        gap: 5px;
+    }
+
+
+    .radio-group label,
+    .checkbox-group label {
+        min-height: 44px;
+    }
+
+
+    /* Кнопка */
+
+    .submit-button {
+        min-height: 44px;
+    }
+
+
+    .hero-section {
+        padding: 40px 0;
+    }
+
+
+    .hero-section h1 {
+        font-size: 28px;
+    }
+
+
+    .intro {
+        font-size: 18px;
+    }
+
+
+    .section {
+        padding: 40px 0;
+    }
+
+
+    .section h2 {
+        font-size: 26px;
+    }
+
+
+    .back-to-top {
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+}
+
+
+/* ==================================================
+   АДАПТИВНІСТЬ — МАЛИЙ СМАРТФОН
+   до 480px
+================================================== */
+
+@media screen and (max-width: 480px) {
+
+    body {
+        padding-top: 175px;
+    }
+
+
+    html {
+        scroll-padding-top: 185px;
+    }
+
+
+    .container {
+        padding: 15px;
+    }
+
+
+    .hero-section {
+        padding: 30px 0;
+    }
+
+
+    .hero-section h1 {
+        font-size: 24px;
+    }
+
+
+    .section h2 {
+        font-size: 20px;
+    }
+
+
+    .section h3 {
+        font-size: 18px;
+    }
+
+
+    .intro {
+        font-size: 16px;
+    }
+
+
+    .logo {
+        font-size: 20px;
+    }
+
+
+    .nav-menu {
+        gap: 5px;
+    }
+
+
+    .nav-menu a {
+        font-size: 14px;
+
+        padding: 8px;
+    }
+
+
+    .card {
+        padding: 20px;
+    }
+
+
+    .info-card {
+        padding: 20px;
+    }
+
+
+    .feedback-form {
+        padding: 15px;
+    }
+
+
+    /* Кнопка вгору */
+
+    .back-to-top {
+        width: 40px;
+        height: 40px;
+
+        right: 15px;
+        bottom: 15px;
+    }
+
+
+    /* Щоб badge у таблиці не заважав */
+
+    table {
+        font-size: 14px;
+    }
+
+
+    th,
+    td {
+        padding: 8px;
+    }
+
+
+    table .badge {
+        white-space: nowrap;
+
+        font-size: 11px;
+
+        padding: 4px 7px;
+    }
+
+}
