@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minecraft — світ пригод</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Шапка сайту -->
+    <header class="site-header">
+        <div class="header-container">
+
+            <div class="logo">
+                Minecraft
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#home">Головна</a>
+                <a href="#about">Про Minecraft</a>
+                <a href="#gallery">Галерея</a>
+                <a href="#facts">Факти</a>
+                <a href="#feedback">Відгук</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- Головний блок -->
+    <main>
+
+        <section id="home" class="hero-section">
+            <div class="container">
+
+                <h1>Minecraft — світ пригод і творчості</h1>
+
+                <img
+                    src="images mine.webp"
+                    alt="Обкладинка гри Minecraft"
+                    class="main-image"
+                >
+
+                <p class="intro">
+                    Minecraft — це світ пригод, досліджень,
+                    будівництва та творчості.
+                </p>
+
+                <a href="#about" class="hero-button">
+                    Дізнатися більше
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- Про Minecraft -->
+        <section id="about" class="section">
+            <div class="container">
+
+                <h2>Що таке Minecraft?</h2>
+
+                <div class="cards">
+
+                    <article class="card">
+                        <span class="badge">Пригоди</span>
+
+                        <h3>Дослідження світу</h3>
+
+                        <p>
+                            У Minecraft можна досліджувати величезний
+                            відкритий світ, знаходити нові місця,
+                            печери, села та різні біоми.
+                        </p>
+                    </article>
+
+
+                    <article class="card">
+                        <span class="badge">Будівництво</span>
+
+                        <h3>Створення будівель</h3>
+
+                        <p>
+                            Гравець може будувати будинки, замки,
+                            міста та інші споруди з різноманітних блоків.
+                        </p>
+                    </article>
+
+
+                    <article class="card">
+                        <span class="badge">Творчість</span>
+
+                        <h3>Власний світ</h3>
+
+                        <p>
+                            Minecraft дозволяє створювати власні
+                            конструкції та реалізовувати різні творчі ідеї.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Інформаційний блок -->
+        <section class="section section-alt">
+            <div class="container">
+
+                <aside class="info-card">
+
+                    <h2>Особливості Minecraft</h2>
+
+                    <p>
+                        Minecraft поєднує дослідження, виживання,
+                        будівництво та творчість. Саме тому кожен
+                        гравець може створити власну історію.
+                    </p>
+
+                </aside>
+
+            </div>
+        </section>
+
+
+        <!-- Галерея -->
+        <section id="gallery" class="section">
+            <div class="container">
+
+                <h2>Галерея Minecraft</h2>
+
+                <div class="grid-gallery">
+
+                    <div class="gallery-item">
+                        <img
+                            src="images mine.webp"
+                            alt="Minecraft"
+                        >
+                    </div>
+
+                    <div class="gallery-item">
+                        <img
+                            src="images mine.webp"
+                            alt="Світ Minecraft"
+                        >
+                    </div>
+
+                    <div class="gallery-item">
+                        <img
+                            src="images mine.webp"
+                            alt="Будівництво в Minecraft"
+                        >
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Факти -->
+        <section id="facts" class="section section-alt">
+            <div class="container">
+
+                <h2>Цікаві факти</h2>
+
+                <div class="table-wrapper">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>№</th>
+                                <th>Факт</th>
+                                <th>Категорія</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Minecraft має великий відкритий світ</td>
+                                <td>
+                                    <span class="badge">Світ</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
+                                <td>У грі можна будувати різні споруди</td>
+                                <td>
+                                    <span class="badge">Будівництво</span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+                                <td>Гравці можуть грати разом</td>
+                                <td>
+                                    <span class="badge">Мультиплеєр</span>
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Форма відгуку -->
+        <section id="feedback" class="section">
+            <div class="container">
+
+                <h2>Залишити відгук</h2>
+
+                <form class="feedback-form">
+
+                    <div class="form-group">
+                        <label for="name">Ваше ім'я:</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Введіть ім'я"
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@gmail.com"
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Ваш режим гри:</label>
+
+                        <div class="radio-group">
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="mode"
+                                    value="survival"
+                                >
+                                Виживання
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="mode"
+                                    value="creative"
+                                >
+                                Творчий
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Що вам подобається?</label>
+
+                        <div class="checkbox-group">
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="likes"
+                                    value="building"
+                                >
+                                Будівництво
+                            </label>
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="likes"
+                                    value="adventure"
+                                >
+                                Пригоди
+                            </label>
+
+                            <label>
+                                <input
+                                    type="checkbox"
+                                    name="likes"
+                                    value="exploration"
+                                >
+                                Дослідження
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">Ваш відгук:</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Напишіть свій відгук..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="submit-button">
+                        Надіслати відгук
+                    </button>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Кнопка вгору -->
+    <a href="#home" class="back-to-top">
+        ↑
+    </a>
+
+
+    <!-- Підвал -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p>
+                © 2026 Minecraft — світ пригод
+            </p>
+
+            <p>
+                Практична робота з веброзробки
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
